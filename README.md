@@ -1,0 +1,1 @@
+# pytest-qa-suite
